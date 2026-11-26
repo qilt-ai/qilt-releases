@@ -1,0 +1,27 @@
+**1. Who and what.** This licence is between you and PSQR Technologies LLC, a Delaware limited liability company ("we", "us"), the maker of Qilt. "The Software" means the Qilt program you download from our release page or install through our package tap, in any version, with the files it includes. "Local Mode" means the Software running on your own computer with its record on that computer and no connection to our service. "The Cloud Service" means our hosted roster, which the Software can connect to when you turn Cloud on, and which has its own subscription terms.
+
+**2. What you may do.** We grant you a personal, non-exclusive, non-transferable, revocable licence to install and run the Software in Local Mode on computers you own or control, for your own use, and to let the agents you run on those computers use it. Local Mode is free of charge. You may make copies of the Software as reasonably needed for installation and backup, each with its notices intact.
+
+**3. What you may not do.** You may not: (a) sell, rent, lease, lend, sublicense, publish or otherwise distribute the Software or any part of it; (b) modify the Software or make works derived from it; (c) reverse engineer, decompile or disassemble the Software, or attempt to derive its source, except to the extent that the law of your jurisdiction expressly permits this despite this clause; (d) remove or alter any notice of ours in the Software; (e) use the Software to build or operate a product or service that competes with it or with the Cloud Service; (f) circumvent any limit, licence check or subscription control in the Software or the Cloud Service; (g) use the Software in violation of law.
+
+**4. The Cloud Service.** The Cloud Service is offered under separate terms and a paid subscription. Turning Cloud on in the Software means you accept those terms for what the Software then sends to and receives from the Cloud Service. Nothing in this licence gives you a right to the Cloud Service.
+
+**5. Ownership.** The Software is licensed, not sold. We and our licensors keep all rights in it not expressly granted here. If you send us suggestions or feedback about the Software, you give us a perpetual, worldwide, royalty-free licence to use them without obligation to you.
+
+**6. Your record and your agents.** In Local Mode the Software keeps your record on your computer and sends none of its content to us. Your agents remain sessions with their own vendors under those vendors' terms and your own accounts with them; the Software does not bill or meter your use of those vendors. Diagnostic information the Software shows you stays on your computer unless you choose to send it to us.
+
+**7. Previews and versions.** Releases marked as previews are provided for evaluation and may change or be withdrawn. Every version we release stays available on our release page; updating is your choice, and we have no obligation to maintain or support any version.
+
+**8. Third-party components.** The Software includes third-party components under their own licences, listed in the notices it includes. Those licences govern those components.
+
+**9. Term and ending.** This licence lasts until it ends. It ends automatically if you breach it. You may end it at any time by uninstalling the Software and destroying your copies. When it ends, you must stop using the Software; sections 5, 6, 10, 11, 12 and 13 survive.
+
+**10. No warranty.** The Software is provided "as is" and "as available", without warranty of any kind, express or implied, including any warranty of merchantability, fitness for a particular purpose, title or non-infringement, to the fullest extent the law allows. We do not warrant that the Software will be error-free, uninterrupted or secure, or that it will wake, deliver to or keep every agent's record in every circumstance.
+
+**11. Limits on liability.** To the fullest extent the law allows, we are not liable for any indirect, incidental, special, consequential or punitive damages, or for lost profits, revenue, data or use, arising from the Software or this licence, however caused; and our total liability for all claims relating to the Software is limited to the amount you paid us for the Software in the twelve months before the claim. Some jurisdictions do not allow some of these limits, so some may not apply to you.
+
+**12. Compliance.** You will comply with applicable export, sanctions and other laws in using the Software, and you confirm that you are not barred from receiving it under those laws.
+
+**13. General.** This licence is governed by the law of the State of Delaware, United States, and its courts have exclusive jurisdiction, subject to any mandatory consumer law where you live. It is the entire agreement between you and us about the Software and replaces any earlier terms for it, except that version 0.0.0 remains under the licence it shipped with. If a part of it is unenforceable, the rest stays in force. We may offer later versions of the Software under a changed licence, which applies to those versions. You may not assign this licence; we may assign it to a successor of our business.
+
+**14. Contact.** PSQR Technologies LLC; the support address on the release page.
