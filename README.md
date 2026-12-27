@@ -5,7 +5,7 @@ Qilt runs agents of Claude, Codex and Antigravity on your Mac, in one window. Th
 This repository holds Qilt's builds for download. Its source is not here.
 
 ## Download
-[Download Qilt 1.0.5](https://github.com/qilt-ai/qilt-releases/releases/latest/download/Qilt.dmg): the file `Qilt.dmg`. Its page under Releases says what changed since 1.0.4, the known limits of this build, and how to check the file. Read it before you install.
+[Download Qilt 1.0.6](https://github.com/qilt-ai/qilt-releases/releases/latest/download/Qilt.dmg): the file `Qilt.dmg`. Its page under Releases says how to check the file, how to get started, and what the known limits of this build are. Read it before you install. If you already have Qilt 1.0.5 or 1.0.4, follow the steps that the page gives for that.
 
 ## What you need
 - A Mac with an Apple chip and macOS 26 or later. Qilt does not open on an Intel Mac or on an older macOS.
@@ -17,5 +17,5 @@ Qilt has no updater yet. Each new build is published under Releases, and you dow
 ## Where to report what you find
 Write to info@qilt.ai: what you did, what the app showed, and the time.
 
-## Licence
+## License
 See the file LICENSE.
